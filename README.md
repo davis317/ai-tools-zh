@@ -2,7 +2,7 @@
 
 > 非官方镜像 / 使用指南（unofficial mirror/guide）；所有权利归原作者所有，详见 [NOTICE](NOTICE)。
 
-站点：https://davisweee.github.io/ai-tools-zh/　·　数据核对日期：2026-11-14（GitHub API）
+站点：https://davis317.github.io/ai-tools-zh/　·　数据核对日期：2026-11-14（GitHub API）
 
 ## 工具列表
 
@@ -17,9 +17,9 @@
   2. 运行 `pdf2zh -i` 打开网页界面（默认 7860 端口），上传 PDF。
   3. 选择翻译服务并填写所需 API Key（用免费服务则无需），点击翻译，得到中英双语 PDF。
 - **下载**：
-  - 网盘整合包：`https://github.com/davisWeee/ai-tools-zh/releases/download/packs-v1/pdf2zh-v1.9.11-win64.zip`（待填写）
+  - 网盘整合包：`https://github.com/davis317/ai-tools-zh/releases/download/packs-v1/pdf2zh-v1.9.11-win64.zip`（待填写）
   - 官方 GitHub：<https://github.com/PDFMathTranslate/PDFMathTranslate>（[Releases](https://github.com/PDFMathTranslate/PDFMathTranslate/releases/latest)）
-- 网页版教程：[pdfmathtranslate.html](https://davisweee.github.io/ai-tools-zh/pdfmathtranslate.html)
+- 网页版教程：[pdfmathtranslate.html](https://davis317.github.io/ai-tools-zh/pdfmathtranslate.html)
 
 ### Buzz
 
@@ -33,7 +33,7 @@
 - **下载**：
   - 网盘整合包：`{{QUARK_LINK_BUZZ}}`（待填写）
   - 官方 GitHub：<https://github.com/chidiwilliams/buzz>（[Releases](https://github.com/chidiwilliams/buzz/releases/latest)）
-- 网页版教程：[buzz.html](https://davisweee.github.io/ai-tools-zh/buzz.html)
+- 网页版教程：[buzz.html](https://davis317.github.io/ai-tools-zh/buzz.html)
 
 ### SmartSub（妙幕）
 
@@ -45,9 +45,9 @@
   2. 在软件内选择语音识别模型，并在翻译设置里选择翻译服务、填写 API 信息。
   3. 拖入视频，选择源语言与目标语言，开始处理，导出字幕文件或烧录进视频。
 - **下载**：
-  - 网盘整合包：`https://github.com/davisWeee/ai-tools-zh/releases/download/packs-v1/SmartSub_Windows_3.12.2_x64.exe`（待填写）
+  - 网盘整合包：`https://github.com/davis317/ai-tools-zh/releases/download/packs-v1/SmartSub_Windows_3.12.2_x64.exe`（待填写）
   - 官方 GitHub：<https://github.com/buxuku/SmartSub>（[Releases](https://github.com/buxuku/SmartSub/releases/latest)）
-- 网页版教程：[smartsub.html](https://davisweee.github.io/ai-tools-zh/smartsub.html)
+- 网页版教程：[smartsub.html](https://davis317.github.io/ai-tools-zh/smartsub.html)
 
 ### VideoLingo
 
@@ -62,7 +62,7 @@
 - **下载**：
   - 网盘整合包：`{{QUARK_LINK_VIDEOLINGO}}`（待填写）
   - 官方 GitHub：<https://github.com/Huanshere/VideoLingo>（[Releases](https://github.com/Huanshere/VideoLingo/releases/latest)）
-- 网页版教程：[videolingo.html](https://davisweee.github.io/ai-tools-zh/videolingo.html)
+- 网页版教程：[videolingo.html](https://davis317.github.io/ai-tools-zh/videolingo.html)
 
 ### comic-translate
 
@@ -74,9 +74,9 @@
   2. 在设置里选择源语言、目标语言以及翻译服务（填写对应 API Key）。
   3. 导入漫画图片或压缩包，运行自动翻译，检查并微调后导出。
 - **下载**：
-  - 网盘整合包：`https://github.com/davisWeee/ai-tools-zh/releases/download/packs-v1/ct-3.0.3-win-setup.exe`（待填写）
+  - 网盘整合包：`https://github.com/davis317/ai-tools-zh/releases/download/packs-v1/ct-3.0.3-win-setup.exe`（待填写）
   - 官方 GitHub：<https://github.com/ogkalu2/comic-translate>（[Releases](https://github.com/ogkalu2/comic-translate/releases/latest)）
-- 网页版教程：[comic-translate.html](https://davisweee.github.io/ai-tools-zh/comic-translate.html)
+- 网页版教程：[comic-translate.html](https://davis317.github.io/ai-tools-zh/comic-translate.html)
 
 ## FAQ
 

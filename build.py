@@ -3,8 +3,8 @@
 import html, os
 GC = "https://venture-xinghe.goatcounter.com/count"   # same GoatCounter site as xinghe-cinema.surge.sh
 VERIFIED = "2026-11-14"
-REPO = "https://github.com/davisWeee/ai-tools-zh"
-SITE = "https://davisweee.github.io/ai-tools-zh/"
+REPO = "https://github.com/davis317/ai-tools-zh"
+SITE = "https://davis317.github.io/ai-tools-zh/"
 
 TOOLS = [
  dict(slug="pdfmathtranslate", name="PDFMathTranslate (pdf2zh)", token="PDFMATHTRANSLATE",
